@@ -1,6 +1,6 @@
-# Hi, I'm Shubham Somavamshi 👋
+# Hi, I'm Shubham Somavamshi 
 
-### Frontend Development · React.js · Next.js · TypeScript
+🚀 Building modern web apps &nbsp;•&nbsp; 🎨 Crafting clean UI &nbsp;•&nbsp; ⚡ Focused on performance
 
 Frontend Developer Intern at **Opus Bloc**, building an AI-powered voice-calling platform.
 
