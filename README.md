@@ -89,12 +89,7 @@ Work projects at AccioJob: a connect platform and an AI agent for handling claim
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-somavamshi991823/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Shubham_somavamshi/)
- 
-*⭐ If you like my work, drop a star on my repos!*
- 
+
 </div>
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
- 
- 
+
 
