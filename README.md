@@ -51,3 +51,52 @@ I'm passionate about software development and solving real-world problems. I enj
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+
+## 🚀 What I Build
+ 
+- ⚛️ Responsive, scalable web apps with **React, Next.js and TypeScript**
+- 🔌 **REST APIs** with authentication, authorization and validation
+- 📊 Interactive dashboards and reusable component libraries
+- 🤖 AI-powered features and integrations
+ 
+---
+ 
+## 📊 GitHub Stats
+ 
+<div align="center">
+ 
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
+ 
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="streak"/>
+ 
+</div>
+ 
+---
+ 
+## 📌 Featured Projects
+ 
+| Project | Description | Tech |
+|---|---|---|
+| [**Datavexa**](https://github.com/shubham5C7/Datavexa) | Data-focused project built with Python | Python |
+| [**AI-Powered Virtual Try-On Platform**](https://github.com/shubham5C7/AI-Powered-Virtual-Try-On-Platform) | AI platform that lets users virtually try products before buying | TypeScript, React, AI |
+| **Resume Builder** | Web app to create and download professional resumes | React, JavaScript |
+| **Accio Connect & AI Claiming Agent** | Work projects at AccioJob: a connect platform and an AI agent for handling claims | Next.js, TypeScript, AI Agents |
+ 
+---
+ 
+## 🤝 Let's Connect
+ 
+<div align="center">
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_ID)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://your-site.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_ID)
+ 
+*⭐ If you like my work, drop a star on my repos!*
+ 
+</div>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
