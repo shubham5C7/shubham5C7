@@ -125,7 +125,28 @@ AI platform that lets users virtually try products before buying.
  
 [View Repository](https://github.com/shubham5C7/AI-Powered-Virtual-Try-On-Platform)
  
-
+ 
+## 📊 Problem Solving
+ 
+I actively practice Data Structures & Algorithms on LeetCode.
+ 
+- **250+** LeetCode problems solved in JavaScript
+- Regular DSA practice
+- Focus areas: arrays, hashing, trees, graphs, binary search, greedy and dynamic programming
+ 
+[LeetCode →](https://leetcode.com/u/Shubham_somavamshi/)
+ 
+---
+ 
+## 🔗 Connect
+ 
+| Platform | Link |
+|---|---|
+| 💼 LinkedIn | [Shubham Somavamshi](https://www.linkedin.com/in/shubham-somavamshi991823/) |
+| 💻 GitHub | [shubham5C7](https://github.com/shubham5C7) |
+| 🧠 LeetCode | [Shubham_somavamshi](https://leetcode.com/u/Shubham_somavamshi/) |
+ 
+<div align="center">
  
 ---
  
