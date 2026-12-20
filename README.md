@@ -9,9 +9,15 @@ I have hands-on experience building responsive, scalable, and user-friendly web 
 I'm passionate about software development and solving real-world problems. I enjoy exploring new technologies, writing clean and maintainable code, strengthening my technical skills, and continuously growing as a developer.
 
 ---
-
+## 🚀 What I Build
+ 
+- ⚛️ Responsive, scalable web apps with **React, Next.js and TypeScript**
+- 🔌 **REST APIs** with authentication, authorization and validation
+- 📊 Interactive dashboards and reusable component libraries
+- 🤖 AI-powered features and integrations
 ## 🛠 Tech Stack
 ### 🎨 Frontend
+---
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -64,24 +70,62 @@ I'm passionate about software development and solving real-world problems. I enj
  
 ## 📌 Featured Projects
  
-### Datavexa
-🔗 [github.com/shubham5C7/Datavexa](https://github.com/shubham5C7/Datavexa)  
-Data-focused project built with Python.  
-`Python`
+### 🤖 AI Resume Builder
+AI-assisted resume creation platform with structured editing and resume generation workflows.
  
-### AI-Powered Virtual Try-On Platform
-🔗 [github.com/shubham5C7/AI-Powered-Virtual-Try-On-Platform](https://github.com/shubham5C7/AI-Powered-Virtual-Try-On-Platform)  
-AI platform that lets users virtually try products before buying.  
-`TypeScript` `React` `AI`
+**Built with:** React, JavaScript, AI API
  
-### Resume Builder
-🔗 [github.com/shubham5C7/YOUR_REPO_NAME](https://github.com/shubham5C7/YOUR_REPO_NAME)  
-Web app to create and download professional resumes.  
-`React` `JavaScript`
+**Engineering focus:**
+- AI API integration
+- Resume editing workflows
+- State management
+- PDF generation
  
-### Accio Connect & AI Claiming Agent
-Work projects at AccioJob: a connect platform and an AI agent for handling claims.  
-`Next.js` `TypeScript` `AI Agents`
+[View Repository](https://github.com/shubham5C7/ai-resume-builder)
+ 
+---
+ 
+### 📞 AI Calling Agent
+AI-powered voice-calling platform that automates phone conversations with intelligent agents.
+ 
+**Built with:** React, TypeScript, AI Agents
+ 
+**Engineering focus:**
+- Interactive dashboards
+- REST API integration
+- Real-time data handling
+- Reusable component architecture
+ 
+---
+ 
+### 🔗 Accio Connect
+Community platform where users can create communities, publish content, interact, and communicate.
+ 
+**Built with:** React, Node.js, Express, MongoDB, JWT
+ 
+**Engineering focus:**
+- Authentication and protected routes
+- REST API architecture
+- Post and media management
+- Frontend/backend separation
+ 
+[View Repository](https://github.com/shubham5C7/AccioConnect)
+ 
+---
+ 
+### 👗 AI-Powered Virtual Try-On Platform
+AI platform that lets users virtually try products before buying.
+ 
+**Built with:** TypeScript, React, AI
+ 
+**Engineering focus:**
+- AI model/API integration
+- Image handling and processing
+- Component-based frontend architecture
+ 
+[View Repository](https://github.com/shubham5C7/AI-Powered-Virtual-Try-On-Platform)
+ 
+
  
 ---
  
