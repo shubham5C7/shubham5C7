@@ -15,6 +15,7 @@ I'm passionate about software development and solving real-world problems. I enj
 - 🔌 **REST APIs** with authentication, authorization and validation
 - 📊 Interactive dashboards and reusable component libraries
 - 🤖 AI-powered features and integrations
+---
 ## 🛠 Tech Stack
 ### 🎨 Frontend
 ---
@@ -57,15 +58,6 @@ I'm passionate about software development and solving real-world problems. I enj
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-
-## 🚀 What I Build
- 
-- ⚛️ Responsive, scalable web apps with **React, Next.js and TypeScript**
-- 🔌 **REST APIs** with authentication, authorization and validation
-- 📊 Interactive dashboards and reusable component libraries
-- 🤖 AI-powered features and integrations
- 
 ---
  
 ## 📌 Featured Projects
