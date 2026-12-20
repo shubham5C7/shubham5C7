@@ -62,27 +62,26 @@ I'm passionate about software development and solving real-world problems. I enj
  
 ---
  
-## 📊 GitHub Stats
- 
-<div align="center">
- 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
- 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="streak"/>
- 
-</div>
- 
----
- 
 ## 📌 Featured Projects
  
-| Project | Description | Tech |
-|---|---|---|
-| [**Datavexa**](https://github.com/shubham5C7/Datavexa) | Data-focused project built with Python | Python |
-| [**AI-Powered Virtual Try-On Platform**](https://github.com/shubham5C7/AI-Powered-Virtual-Try-On-Platform) | AI platform that lets users virtually try products before buying | TypeScript, React, AI |
-| **Resume Builder** | Web app to create and download professional resumes | React, JavaScript |
-| **Accio Connect & AI Claiming Agent** | Work projects at AccioJob: a connect platform and an AI agent for handling claims | Next.js, TypeScript, AI Agents |
+### Datavexa
+🔗 [github.com/shubham5C7/Datavexa](https://github.com/shubham5C7/Datavexa)  
+Data-focused project built with Python.  
+`Python`
+ 
+### AI-Powered Virtual Try-On Platform
+🔗 [github.com/shubham5C7/AI-Powered-Virtual-Try-On-Platform](https://github.com/shubham5C7/AI-Powered-Virtual-Try-On-Platform)  
+AI platform that lets users virtually try products before buying.  
+`TypeScript` `React` `AI`
+ 
+### Resume Builder
+🔗 [github.com/shubham5C7/YOUR_REPO_NAME](https://github.com/shubham5C7/YOUR_REPO_NAME)  
+Web app to create and download professional resumes.  
+`React` `JavaScript`
+ 
+### Accio Connect & AI Claiming Agent
+Work projects at AccioJob: a connect platform and an AI agent for handling claims.  
+`Next.js` `TypeScript` `AI Agents`
  
 ---
  
@@ -99,4 +98,4 @@ I'm passionate about software development and solving real-world problems. I enj
  
 </div>
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
+
